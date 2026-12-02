@@ -1,8 +1,85 @@
 {
-  "last_updated": "2026-12-02T16:31:07+09:00",
-  "total_reports": 35053,
+  "last_updated": "2026-12-03T02:56:56+09:00",
+  "total_reports": 35058,
   "activist_reports": 1933,
   "reports": [
+    {
+      "doc_id": "S100ZLJA",
+      "date": "2026-12-02",
+      "filer_name": "藤本　茂",
+      "issuer_name": "E34663",
+      "sec_code": "4430",
+      "target_company": "東海ソフト株式会社",
+      "report_type": "訂正報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJA",
+      "holding_ratio": 5.12,
+      "purpose": "純投資",
+      "purpose_detail": "純投資",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZLJ2",
+      "date": "2026-12-02",
+      "filer_name": "アーカス・インベストメント・リミテッド",
+      "issuer_name": "E35153",
+      "sec_code": "2980",
+      "target_company": "SREホールディングス株式会社",
+      "report_type": "新規報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJ2",
+      "holding_ratio": 5.01,
+      "purpose": "経営関与",
+      "purpose_detail": "発行者に対して支配を及ぼす意図のない顧客（多数）の消極的投資の為の購入",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZL9G",
+      "date": "2026-12-02",
+      "filer_name": "宮本　早苗",
+      "issuer_name": "E33822",
+      "sec_code": "6570",
+      "target_company": "株式会社共和コーポレーション",
+      "report_type": "訂正報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL9G",
+      "holding_ratio": 5.98,
+      "purpose": "経営関与",
+      "purpose_detail": "創業者の配偶者であり、経営に参加するため、また経営の安定化を図るため保有しております。",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZKZL",
+      "date": "2026-12-02",
+      "filer_name": "シンプレクス・アセット・マネジメント株式会社",
+      "issuer_name": "E01828",
+      "sec_code": "6971",
+      "target_company": "日本航空電子工業株式会社",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKZL",
+      "holding_ratio": 16.95,
+      "purpose": "純投資",
+      "purpose_detail": "投資一任契約または投資信託委託契約に基づく純投資",
+      "is_activist": false,
+      "is_notable": true,
+      "activist_id": "simplex",
+      "activist_type": "notable_holder"
+    },
+    {
+      "doc_id": "S100ZLK4",
+      "date": "2026-12-02",
+      "filer_name": "ＡＩ　ｉｎｓｉｄｅ株式会社",
+      "issuer_name": "E35345",
+      "sec_code": "4488",
+      "target_company": "ＡＩ　ｉｎｓｉｄｅ株式会社",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLK4",
+      "holding_ratio": 47.06,
+      "purpose": "経営関与",
+      "purpose_detail": "発行会社の創業者かつ代表取締役社長CEOであり、経営への参加および経営の安定化を図るために、安定株主として保有しております。",
+      "is_activist": false,
+      "is_notable": false
+    },
     {
       "doc_id": "S100ZLAJ",
       "date": "2026-12-02",
@@ -543359,6 +543436,15 @@
       ],
       "holdings": [
         {
+          "sec_code": "6971",
+          "filer_name": "シンプレクス・アセット・マネジメント株式会社",
+          "target_company": "日本航空電子工業株式会社",
+          "date": "2026-12-02",
+          "holding_ratio": 16.95,
+          "purpose": "純投資",
+          "report_type": "変更報告"
+        },
+        {
           "sec_code": "4094",
           "filer_name": "シンプレクス・アセット・マネジメント株式会社",
           "target_company": "日本化学産業株式会社",
@@ -543373,15 +543459,6 @@
           "target_company": "株式会社TMH",
           "date": "2026-11-16",
           "holding_ratio": 14.84,
-          "purpose": "純投資",
-          "report_type": "変更報告"
-        },
-        {
-          "sec_code": "6971",
-          "filer_name": "シンプレクス・アセット・マネジメント株式会社",
-          "target_company": "日本航空電子工業株式会社",
-          "date": "2026-11-09",
-          "holding_ratio": 15.9,
           "purpose": "純投資",
           "report_type": "変更報告"
         },
@@ -543575,8 +543652,8 @@
           "report_type": "変更報告"
         }
       ],
-      "report_count": 59,
-      "latest_date": "2026-11-20"
+      "report_count": 60,
+      "latest_date": "2026-12-02"
     },
     "3d_investment": {
       "id": "3d_investment",
