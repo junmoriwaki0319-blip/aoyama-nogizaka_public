@@ -1,8 +1,100 @@
 {
-  "last_updated": "2026-12-18T01:13:36+09:00",
-  "total_reports": 35789,
+  "last_updated": "2026-12-18T10:52:14+09:00",
+  "total_reports": 35795,
   "activist_reports": 1959,
   "reports": [
+    {
+      "doc_id": "S100ZNSD",
+      "date": "2026-12-18",
+      "filer_name": "株式会社ワイエムシィ",
+      "issuer_name": "E00882",
+      "sec_code": "4406",
+      "target_company": "新日本理化株式会社",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZNSD",
+      "holding_ratio": 6.9,
+      "purpose": "純投資",
+      "purpose_detail": "純投資として保有",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZOFT",
+      "date": "2026-12-18",
+      "filer_name": "三井住友トラスト・アセットマネジメント株式会社",
+      "issuer_name": "E14005",
+      "sec_code": "8803",
+      "target_company": "平和不動産リート投資法人",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOFT",
+      "holding_ratio": 13.86,
+      "purpose": "その他",
+      "purpose_detail": "投資信託契約、投資一任契約に基づく運用を目的として保有するもの。",
+      "is_activist": false,
+      "is_notable": true,
+      "activist_id": "sumitomo_mitsui_trust",
+      "activist_type": "notable_holder"
+    },
+    {
+      "doc_id": "S100ZOXS",
+      "date": "2026-12-18",
+      "filer_name": "安達　慶高",
+      "issuer_name": "E33854",
+      "sec_code": "7320",
+      "target_company": "Solvvy株式会社",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOXS",
+      "holding_ratio": 5.17,
+      "purpose": "その他",
+      "purpose_detail": "発行会社の代表取締役であり、安定株主として株式を保有しております。",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZOXH",
+      "date": "2026-12-18",
+      "filer_name": "株式会社中国銀行",
+      "issuer_name": "E03678",
+      "sec_code": "8542",
+      "target_company": "株式会社トマト銀行",
+      "report_type": "新規報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOXH",
+      "holding_ratio": 12.19,
+      "purpose": "政策投資",
+      "purpose_detail": "地域金融システムの安定及び地域経済の持続的発展に資することを目的として政策投資目的で保有するもの",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZOYE",
+      "date": "2026-12-18",
+      "filer_name": "株式会社中国銀行",
+      "issuer_name": "E03678",
+      "sec_code": "8542",
+      "target_company": "株式会社トマト銀行",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOYE",
+      "holding_ratio": 9.21,
+      "purpose": "政策投資",
+      "purpose_detail": "地域金融システムの安定及び地域経済の持続的発展に資することを目的として政策投資目的で保有するもの",
+      "is_activist": false,
+      "is_notable": false
+    },
+    {
+      "doc_id": "S100ZO1C",
+      "date": "2026-12-18",
+      "filer_name": "ベイリー・ギフォード・アンド・カンパニー",
+      "issuer_name": "E34177",
+      "sec_code": "3491",
+      "target_company": "株式会社ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "report_type": "変更報告",
+      "edinet_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZO1C",
+      "holding_ratio": 13.16,
+      "purpose": "その他",
+      "purpose_detail": "投資一任契約に基づき、顧客資産で本件株式を保有している。",
+      "is_activist": false,
+      "is_notable": false
+    },
     {
       "doc_id": "S100ZOA1",
       "date": "2026-12-17",
@@ -544478,6 +544570,15 @@
       "focus_sectors": [],
       "holdings": [
         {
+          "sec_code": "8803",
+          "filer_name": "三井住友トラスト・アセットマネジメント株式会社",
+          "target_company": "平和不動産リート投資法人",
+          "date": "2026-12-18",
+          "holding_ratio": 13.86,
+          "purpose": "その他",
+          "report_type": "変更報告"
+        },
+        {
           "sec_code": "5406",
           "filer_name": "三井住友トラスト・アセットマネジメント株式会社",
           "target_company": "株式会社大阪チタニウムテクノロジーズ",
@@ -544726,15 +544827,6 @@
           "target_company": "株式会社あおぞら銀行",
           "date": "2026-10-21",
           "holding_ratio": 2.13,
-          "purpose": "その他",
-          "report_type": "変更報告"
-        },
-        {
-          "sec_code": "8803",
-          "filer_name": "三井住友トラスト・アセットマネジメント株式会社",
-          "target_company": "平和不動産リート投資法人",
-          "date": "2026-10-15",
-          "holding_ratio": 14.86,
           "purpose": "その他",
           "report_type": "変更報告"
         },
@@ -547268,8 +547360,8 @@
           "report_type": "変更報告"
         }
       ],
-      "report_count": 945,
-      "latest_date": "2026-12-14"
+      "report_count": 946,
+      "latest_date": "2026-12-18"
     },
     "blackrock": {
       "id": "blackrock",
